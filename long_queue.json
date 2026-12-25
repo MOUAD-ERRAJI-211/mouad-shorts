@@ -133,5 +133,86 @@
    "humour étudiant",
    "programmation"
   ]
+ },
+ {
+  "id": "long-components-p2",
+  "series": "components",
+  "part": 2,
+  "duration_s": 271.33,
+  "video_url": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-components-p2/Components_Part2.mp4",
+  "video_url_small": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-components-p2/Components_Part2.mp4",
+  "thumbnail_url": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-components-p2/Components_Part2.jpg",
+  "title": "Arduino vs ESP32 vs Raspberry Pi + ampli, fusible, quartz: les composants kayhdro (P2)",
+  "description": "Arduino, ESP32 w Raspberry Pi f nafs l'breadboard... chkoun fihom li khassek? 🤖\nW 9bel: l'amplificateur, le fusible li kaymout bach t3ich nta, le régulateur, le quartz (l'9alb dyal l'Arduino) w le buzzer.\nPart 2: Ep 11-15 + l'épisode spécial, b darija.\nArduino, ESP32 wla Pi: chno khdamti bih?\n\nChapitres:\n00:00 Ep 11 · Amplifier\n00:41 Ep 12 · Fuse\n01:25 Ep 13 · Voltage regulator\n02:06 Ep 14 · Crystal\n02:47 Ep 15 · Buzzer\n03:31 Special · Arduino vs ESP32 vs Pi\n\nTab3ni bach ma ytfatekch l'episode jay:\nYouTube: @Mouad_er_en\nInstagram: @er_mou_ad\nTikTok: @ereh\nFacebook: mouad\n\nMusique:\n\"Resolutions\" by Scott Buckley, released under CC BY 4.0 (www.scottbuckley.com.au)\n\"Tensions Run High\" by Soundridemusic (no copyright music)\n\n#arduino #esp32 #raspberrypi #electronique #darija",
+  "tags": [
+   "arduino",
+   "esp32",
+   "raspberry pi",
+   "électronique",
+   "darija",
+   "composants électroniques",
+   "amplificateur",
+   "fusible",
+   "régulateur de tension",
+   "quartz",
+   "buzzer",
+   "maroc",
+   "électronique débutant",
+   "talking components"
+  ]
+ },
+ {
+  "id": "long-zoomout-p1",
+  "series": "zoomout",
+  "part": 1,
+  "duration_s": 219.53,
+  "video_url": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-zoomout-p1/Zoom_out_Part1.mp4",
+  "video_url_small": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-zoomout-p1/Zoom_out_Part1.mp4",
+  "thumbnail_url": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-zoomout-p1/Zoom_out_Part1.jpg",
+  "title": "Kifach l'IA katfkker? Neural networks, ChatGPT w Face ID mcherhin b darija 🧠",
+  "description": "Chno kayn dakhel l'IA? 🧠\nLes réseaux de neurones, kifach l'IA kat3allem, kifach ChatGPT kayfhem l'klam, w kifach Face ID kay3ref wjhek.\n4 épisodes f video wa7da, b darija w b animations.\nChno bghiti nchar7o mn ba3d?\n\nChapitres:\n00:00 Neural networks\n00:38 How AI learns\n01:34 How ChatGPT works\n02:39 Face ID\n\nTab3ni bach ma ytfatekch l'episode jay:\nYouTube: @Mouad_er_en\nInstagram: @er_mou_ad\nTikTok: @ereh\nFacebook: mouad\n\nMusique:\n\"Resolutions\" by Scott Buckley, released under CC BY 4.0 (www.scottbuckley.com.au)\n\n#ia #chatgpt #darija #maroc #science",
+  "tags": [
+   "intelligence artificielle",
+   "IA",
+   "chatgpt",
+   "réseau de neurones",
+   "neural network",
+   "face id",
+   "machine learning",
+   "deep learning",
+   "darija",
+   "maroc",
+   "zoom out",
+   "tokens",
+   "vecteurs",
+   "science"
+  ]
+ },
+ {
+  "id": "long-fahhemni-p2",
+  "series": "fahhemni",
+  "part": 2,
+  "duration_s": 242.43,
+  "video_url": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-fahhemni-p2/Fahhemni_Part2.mp4",
+  "video_url_small": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-fahhemni-p2/Fahhemni_Part2.mp4",
+  "thumbnail_url": "https://github.com/MOUAD-ERRAJI-211/mouad-shorts/releases/download/long-fahhemni-p2/Fahhemni_Part2.jpg",
+  "title": "Ma t3ti l'code l'7ed! Mima, 2FA, cloud, GPS w cookies 👵📱 Fahhemni a wlidi (P2)",
+  "description": "\"Service client\" tayb3at lik code... w kaytleb mennek t3tih lih? 🚨\nMima kat3allem: l'code 2FA, l'cloud, kifach GPS kay3ref fin nta, les fake news w les cookies.\nPart 2: Ep 10-14, chareko m3a mamakom w jeddatkom!\nWach chi wa7ed tleb mennek l'code?\n\nChapitres:\n00:00 Ep 10 · The 2FA code\n00:50 Ep 11 · The cloud\n01:31 Ep 12 · GPS\n02:25 Ep 13 · Fake news\n03:11 Ep 14 · Cookies\n\nTab3ni bach ma ytfatekch l'episode jay:\nYouTube: @Mouad_er_en\nInstagram: @er_mou_ad\nTikTok: @ereh\nFacebook: mouad\n\nMusique:\n\"Resolutions\" by Scott Buckley, released under CC BY 4.0 (www.scottbuckley.com.au)\n\"Tensions Run High\" by Soundridemusic (no copyright music)\n\n#darija #arnaque #maroc #mima #securite",
+  "tags": [
+   "darija",
+   "arnaque",
+   "2FA",
+   "code de vérification",
+   "cloud",
+   "GPS",
+   "fake news",
+   "cookies",
+   "sécurité informatique",
+   "fahhemni a wlidi",
+   "mima",
+   "telephone",
+   "maroc",
+   "humour marocain"
+  ]
  }
 ]
